@@ -1,0 +1,21 @@
+profiles:
+  local:
+    hosts:
+      west: {provider: libvirt, network: lab-nat}
+      east: {provider: libvirt, network: lab-nat}
+    reachability: private
+  cloud:
+    hosts:
+      west: {provider: hetzner, size_candidate: cx33, public_ipv4: true}
+      east: {provider: hetzner, size_candidate: cx33, public_ipv4: true}
+    reachability: public
+  mixed:
+    hosts:
+      west: {provider: hetzner, size_candidate: cx33, public_ipv4: true}
+      east: {provider: libvirt, network: lab-nat}
+    reachability: public-west
+  existing:
+    hosts:
+      west: {provider: existing, inventory_ref: west}
+      east: {provider: existing, inventory_ref: east}
+    reachability: verify

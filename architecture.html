@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Skupper lab architecture and its source documents: intent, orchestration, providers, networking, scenarios and lifecycle.">
+  <title>Skupper lab architecture · Document explorer</title>
+  <link rel="stylesheet" href="css/layout.css">
+  <script defer src="js/vendor/mini-md.js"></script>
+  <script defer src="js/architecture.js"></script>
+</head>
+<body class="usd-flow-page">
+  <a class="usd-flow-skip" href="#workspace">Skip to architecture</a>
+  <header class="usd-flow-header">
+    <a class="usd-flow-brand" href="architecture.html" aria-label="Skupper lab architecture home"><span class="usd-flow-mark" aria-hidden="true">s</span> skupper<span class="usd-flow-brand-divider">/</span><span class="usd-flow-brand-sub">lab notes</span></a>
+    <a class="usd-flow-doc-link" href="flow.html">Explore the lab lifecycle <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="usd-flow-main">
+    <section class="usd-flow-intro" aria-labelledby="page-title">
+      <div><p class="usd-flow-eyebrow">ARCHITECTURE EXPLORER <span class="usd-flow-proposal">Design proposal</span></p>
+      <h1 id="page-title">Skupper lab architecture<span class="usd-flow-title-dot">.</span></h1>
+      <p class="usd-flow-lede">Explore the system layers and design contracts. Select a node to read its original root-level Markdown document.</p></div>
+      <button class="usd-flow-primary" id="walkthrough" type="button"><span aria-hidden="true">▷</span> Start walkthrough</button>
+    </section>
+    <div class="usd-flow-notice" id="file-notice" role="status" hidden>Markdown details need an HTTP server. From this folder, run <code>python3 -m http.server 8000</code>, then open <strong>http://localhost:8000/architecture.html</strong>. The diagram remains available here.</div>
+    <noscript><p class="usd-flow-notice">Enable JavaScript to explore the diagram, or read <a href="architecture.md">the architecture document</a>.</p></noscript>
+    <section class="usd-flow-workspace" id="workspace" aria-label="Interactive architecture">
+      <div class="usd-flow-map-panel">
+        <div class="usd-flow-toolbar">
+          <span class="usd-flow-toolbar-title">System architecture</span>
+          <span class="usd-flow-map-meta">10 source documents</span>
+        </div>
+        <div class="usd-flow-canvas" id="diagram-panel" role="region" aria-label="System architecture diagram">
+          <div class="usd-flow-canvas-heading"><div><p class="usd-flow-eyebrow" id="view-kicker">LAYERS, CONTRACTS & DESIGN CONTEXT</p><p id="view-description">Provider-neutral intent. Replaceable infrastructure.</p></div><span class="usd-flow-version">SKUPPER V2</span></div>
+          <div class="usd-flow-diagram-scroll" id="diagram-scroll"><svg id="diagram" class="usd-flow-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 850" role="group" aria-label="Skupper lab architecture linked to ten root Markdown documents"></svg></div>
+          <div class="usd-flow-canvas-bottom"><span class="usd-flow-hint">Select a document to explore <span aria-hidden="true">·</span> Use ← → to navigate</span><div class="usd-flow-zoom" aria-label="Diagram zoom"><button id="zoom-out" type="button" aria-label="Zoom out">−</button><button id="zoom-reset" type="button" aria-label="Reset zoom">100%</button><button id="zoom-in" type="button" aria-label="Zoom in">+</button></div></div>
+        </div>
+        <div class="usd-flow-narration" id="narration" hidden role="status"></div>
+        <div class="usd-flow-map-footer"><div class="usd-flow-legend"><span><i class="usd-flow-swatch usd-flow-source"></i>Intent & orchestration</span><span><i class="usd-flow-swatch usd-flow-platform"></i>Infrastructure & scenarios</span><span><i class="usd-flow-swatch usd-flow-outcome"></i>Lifecycle & design context</span></div><p>Arrows show system contracts. The bottom row supplies implementation and design context.</p></div>
+      </div>
+      <aside class="usd-flow-inspector" aria-labelledby="inspector-title">
+        <div class="usd-flow-inspector-header"><div class="usd-flow-inspector-label"><span id="step-label">DOCUMENT 01 / 10</span><span class="usd-flow-inspector-kind" id="inspector-kind">Overview</span></div><h2 id="inspector-title">Lab overview</h2><p class="usd-flow-stack" id="inspector-stack"></p><p class="usd-flow-tagline" id="inspector-tagline"></p></div>
+        <div class="usd-flow-md" id="inspector-body" aria-live="polite" aria-busy="false"></div>
+        <div class="usd-flow-inspector-sources"><a id="markdown-source" href="README.md">Original Markdown ↗</a><a id="context-source" href="flow.html">Lab lifecycle ↗</a></div>
+        <nav class="usd-flow-step-nav" aria-label="Walkthrough navigation"><button id="previous" type="button">Previous</button><span id="step-counter">01 / 10</span><button id="next" type="button">Next document</button></nav>
+      </aside>
+    </section>
+    <footer class="usd-flow-footer"><span>PORTABLE BY DESIGN</span><p>Ansible orchestrates. Providers supply hosts. Skupper connects applications.</p><a href="decisions.md">Decisions & open questions ↗</a></footer>
+  </main>
+</body>
+</html>

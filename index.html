@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the proposed Skupper lab architecture and interactive lab lifecycle.">
+  <title>Skupper labs · Architecture & lifecycle</title>
+  <link rel="stylesheet" href="css/layout.css">
+  <style>
+    .usd-flow-directory{max-width:1000px}
+    .usd-flow-directory-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:36px 0}
+    .usd-flow-directory-link{display:block;padding:28px;background:#fff;border:1px solid #d9e1e8;border-radius:10px;text-decoration:none}
+    .usd-flow-directory-link:hover{border-color:#2b7f80;background:#f2f9f8}
+    .usd-flow-directory-link h2{margin:0 0 12px;font-size:24px;letter-spacing:-.5px}
+    .usd-flow-directory-link p{margin:0;color:#627180}
+    .usd-flow-directory-link span{display:block;margin-top:24px;color:#226d6a;font-weight:600;font-size:14px}
+    @media(max-width:600px){.usd-flow-directory-links{grid-template-columns:1fr}}
+  </style>
+</head>
+<body class="usd-flow-page">
+  <header class="usd-flow-header">
+    <a class="usd-flow-brand" href="index.html" aria-label="Skupper lab notes home"><span class="usd-flow-mark" aria-hidden="true">s</span> skupper<span class="usd-flow-brand-divider">/</span><span class="usd-flow-brand-sub">lab notes</span></a>
+    <a class="usd-flow-doc-link" href="README.md">Read the documentation</a>
+  </header>
+  <main class="usd-flow-main usd-flow-directory">
+    <section class="usd-flow-intro" aria-labelledby="page-title">
+      <div>
+        <p class="usd-flow-eyebrow">SKUPPER LABS <span class="usd-flow-proposal">Design proposal</span></p>
+        <h1 id="page-title">Explore the lab design<span class="usd-flow-title-dot">.</span></h1>
+        <p class="usd-flow-lede">Start with the system architecture, then follow the lifecycle of a portable Skupper V2 lab.</p>
+      </div>
+    </section>
+    <nav class="usd-flow-directory-links" aria-label="Interactive diagrams">
+      <a class="usd-flow-directory-link" href="architecture.html">
+        <h2>System architecture</h2>
+        <p>Explore the system layers, contracts and design context, with all ten root Markdown documents in the inspector.</p>
+        <span>Open architecture</span>
+      </a>
+      <a class="usd-flow-directory-link" href="flow.html">
+        <h2>Lab lifecycle</h2>
+        <p>Follow nine stages from planning to safe teardown, or explore the mixed cloud and local network topology.</p>
+        <span>Open lifecycle</span>
+      </a>
+      <a class="usd-flow-directory-link" href="hello-world.html">
+        <h2>Skupper hello world</h2>
+        <p>Explore the explainable Ansible deployment, eight deployment stages and the complete supplied guide.</p>
+        <span>Open hello world</span>
+      </a>
+    </nav>
+    <footer class="usd-flow-footer"><span>PORTABLE BY DESIGN</span><a href="decisions.md">Decisions & open questions</a></footer>
+  </main>
+</body>
+</html>

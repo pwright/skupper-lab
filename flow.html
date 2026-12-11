@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the proposed portable Skupper V2 lab architecture, from infrastructure intent to verified connectivity and safe teardown.">
+  <title>Setting up Skupper labs · Architecture explorer</title>
+  <link rel="stylesheet" href="css/layout.css">
+  <script defer src="js/vendor/mini-md.js"></script>
+  <script defer src="js/flow.js"></script>
+</head>
+<body class="usd-flow-page">
+  <a class="usd-flow-skip" href="#workspace">Skip to architecture</a>
+  <header class="usd-flow-header">
+    <a class="usd-flow-brand" href="flow.html" aria-label="Skupper lab architecture home"><span class="usd-flow-mark" aria-hidden="true">s</span> skupper<span class="usd-flow-brand-divider">/</span><span class="usd-flow-brand-sub">lab notes</span></a>
+    <a class="usd-flow-doc-link" href="architecture.html">Explore the system architecture <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="usd-flow-main">
+    <section class="usd-flow-intro" aria-labelledby="page-title">
+      <div><p class="usd-flow-eyebrow">ARCHITECTURE EXPLORER <span class="usd-flow-proposal">Design proposal</span></p>
+      <h1 id="page-title">Setting up Skupper labs<span class="usd-flow-title-dot">.</span></h1>
+      <p class="usd-flow-lede">Disposable infrastructure. Reproducible networks. Follow the path from intent to a verified Skupper V2 lab.</p></div>
+      <button class="usd-flow-primary" id="walkthrough" type="button"><span aria-hidden="true">▷</span> Start walkthrough</button>
+    </section>
+    <div class="usd-flow-notice" id="file-notice" role="status" hidden>Markdown details need an HTTP server. From this folder, run <code>python3 -m http.server 8000</code>, then open <strong>http://localhost:8000/flow.html</strong>. The diagram remains available here.</div>
+    <noscript><p class="usd-flow-notice">Enable JavaScript to explore the diagram, or read <a href="architecture.md">the architecture document</a>.</p></noscript>
+    <section class="usd-flow-workspace" id="workspace" aria-label="Interactive architecture">
+      <div class="usd-flow-map-panel">
+        <div class="usd-flow-toolbar">
+          <div class="usd-flow-tabs" role="tablist" aria-label="Architecture view"><button type="button" class="usd-flow-tab" id="lifecycle-tab" role="tab" aria-selected="true" aria-controls="diagram-panel">Lab lifecycle</button><button type="button" class="usd-flow-tab" id="topology-tab" role="tab" aria-selected="false" aria-controls="diagram-panel" tabindex="-1">Mixed topology</button></div>
+          <span class="usd-flow-map-meta" id="map-meta">9 stages · end to end</span>
+        </div>
+        <div class="usd-flow-canvas" id="diagram-panel" role="tabpanel" aria-labelledby="lifecycle-tab">
+          <div class="usd-flow-canvas-heading"><div><p class="usd-flow-eyebrow" id="view-kicker">THE LAB LIFECYCLE</p><p id="view-description">One scenario. Any compatible provider.</p></div><span class="usd-flow-version">SKUPPER V2</span></div>
+          <div class="usd-flow-diagram-scroll" id="diagram-scroll"><svg id="diagram" class="usd-flow-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 650" role="group" aria-label="Nine-stage Skupper lab lifecycle"></svg></div>
+          <div class="usd-flow-canvas-bottom"><span class="usd-flow-hint">Select a stage to explore <span aria-hidden="true">·</span> Use ← → to navigate</span><div class="usd-flow-zoom" aria-label="Diagram zoom"><button id="zoom-out" type="button" aria-label="Zoom out">−</button><button id="zoom-reset" type="button" aria-label="Reset zoom">100%</button><button id="zoom-in" type="button" aria-label="Zoom in">+</button></div></div>
+        </div>
+        <div class="usd-flow-narration" id="narration" hidden role="status"></div>
+        <div class="usd-flow-map-footer"><div class="usd-flow-legend"><span><i class="usd-flow-swatch usd-flow-source"></i>Intent & infrastructure</span><span><i class="usd-flow-swatch usd-flow-platform"></i>Platform & network</span><span><i class="usd-flow-swatch usd-flow-outcome"></i>Validation & lifecycle</span></div><p>Proposed flow — no infrastructure is provisioned by this page.</p></div>
+      </div>
+      <aside class="usd-flow-inspector" aria-labelledby="inspector-title">
+        <div class="usd-flow-inspector-header"><div class="usd-flow-inspector-label"><span id="step-label">STAGE 01 / 09</span><span class="usd-flow-inspector-kind" id="inspector-kind">Intent</span></div><h2 id="inspector-title">Plan the lab</h2><p class="usd-flow-stack" id="inspector-stack"></p><p class="usd-flow-tagline" id="inspector-tagline"></p></div>
+        <div class="usd-flow-md" id="inspector-body" aria-live="polite" aria-busy="false"></div>
+        <div class="usd-flow-inspector-sources"><a id="markdown-source" href="content/plan.md">Stage Markdown ↗</a><a id="context-source" href="lifecycle.md">Source context ↗</a></div>
+        <nav class="usd-flow-step-nav" aria-label="Walkthrough navigation"><button id="previous" type="button">Previous</button><span id="step-counter">01 / 09</span><button id="next" type="button">Next stage</button></nav>
+      </aside>
+    </section>
+    <footer class="usd-flow-footer"><span>PORTABLE BY DESIGN</span><p>Ansible orchestrates. Providers supply hosts. Skupper connects applications.</p><a href="decisions.md">Decisions & open questions ↗</a></footer>
+  </main>
+</body>
+</html>

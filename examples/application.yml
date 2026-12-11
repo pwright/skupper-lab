@@ -1,0 +1,21 @@
+# Logical contract; native Skupper manifests are the deployment authority.
+name: tcp-echo
+services:
+  - routing_key: echo
+    protocol: tcp
+    consumer:
+      site: west
+      listener_name: echo
+      port: 8080
+    provider:
+      site: east
+      connector_name: echo
+      target_service: echo-backend
+      port: 8080
+assertions:
+  - id: echo-roundtrip
+    from_site: west
+    endpoint: echo:8080
+    send: skupper-lab-test
+    expect: skupper-lab-test
+    timeout_seconds: 30

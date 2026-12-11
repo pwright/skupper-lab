@@ -1,0 +1,27 @@
+all:
+  hosts:
+    west:
+      ansible_host: 203.0.113.10
+      ansible_user: fedora
+      host_fqdn: west.example.com
+      public_ip: 203.0.113.10
+      private_ip: null
+      platform: k3s
+      cpu: 4
+      memory_mib: 8192
+      link_endpoint_candidate: west.example.com
+    east:
+      ansible_host: 192.168.122.101
+      ansible_user: fedora
+      host_fqdn: east.lab.example.com
+      public_ip: null
+      private_ip: 192.168.122.101
+      platform: k3s
+      cpu: 4
+      memory_mib: 6144
+      link_endpoint_candidate: null
+  children:
+    kubernetes:
+      hosts:
+        west: {}
+        east: {}

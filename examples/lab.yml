@@ -1,0 +1,18 @@
+name: skupper-lab
+requirements:
+  os: fedora
+  architecture: x86_64
+  cpu: 4
+  memory_mib: 6144
+  disk_gib: 40
+  management: ssh
+  hostname: required
+hosts:
+  west:
+    platform: k3s
+  east:
+    platform: k3s
+versions:
+  fedora: null # Resolve and pin before provisioning.
+  k3s: null
+  skupper: null

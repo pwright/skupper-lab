@@ -1,0 +1,14 @@
+name: tcp-echo
+sites:
+  west:
+    host: west
+    namespace: skupper-west
+    link_access: default
+  east:
+    host: east
+    namespace: skupper-east
+    link_access: none
+links:
+  - connecting_site: east
+    listening_site: west
+    endpoint_requirement: reachable-from-connecting-site
